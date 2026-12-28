@@ -1,5 +1,5 @@
 export function format(seconds) {
-  return `${Math.floor(seconds / 60)}:${seconds % 60}`;
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 }
 
 if (typeof document !== "undefined") {
